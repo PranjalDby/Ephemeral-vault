@@ -1,7 +1,7 @@
 # Ephemeral-vault
 GoQuant Assignment
 # Ephemeral Vault – Temporary Delegated Trading on Solana
-
+# added this to verify for this git learning purpose
 This project implements a secure "Ephemeral Wallet Session" system for Solana.
 A parent wallet can create a temporary delegated vault that:
 ✔ Receives temporary SOL deposits  
