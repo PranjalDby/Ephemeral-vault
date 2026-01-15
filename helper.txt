@@ -7,3 +7,9 @@ For example, are you looking for:
 - Something else?
 
 Please provide more context so I can assist you better.
+This is a Solana backend project built with Rust. It uses:
+- Axum web framework for HTTP endpoints
+- Tokio async runtime
+- Anchor framework for Solana program interaction
+- Serde for JSON serialization
+- An ephemeral vault program dependency for secure operations
