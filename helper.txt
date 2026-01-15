@@ -13,3 +13,49 @@ This is a Solana backend project built with Rust. It uses:
 - Anchor framework for Solana program interaction
 - Serde for JSON serialization
 - An ephemeral vault program dependency for secure operations
+
+
+## Git Workflow for Solana Project
+
+### Branch Strategy
+- `main` - Production-ready code
+- `develop` - Integration branch
+- `feature/*` - Feature branches
+- `bugfix/*` - Bug fix branches
+
+### Commit Workflow
+1. Create feature branch: `git checkout -b feature/your-feature`
+2. Make changes and commit: `git commit -m "feat: description"`
+3. Push to remote: `git push origin feature/your-feature`
+4. Create Pull Request for code review
+5. Merge to develop after approval
+6. Periodic releases: merge develop to main
+
+### Commit Message Format
+- `feat:` - New feature
+- `fix:` - Bug fix
+- `docs:` - Documentation
+- `test:` - Tests
+- `refactor:` - Code refactoring
+- `chore:` - Build/dependency updates
+
+### Pre-commit Checks
+- Run tests: `cargo test`
+- Check formatting: `cargo fmt`
+- Lint: `cargo clippy`
+- Build: `cargo build --release`
+
+### Release Process
+1. Bump version in `Cargo.toml`
+2. Tag release: `git tag -a v1.0.0 -m "Release v1.0.0"`
+3. Push tag: `git push origin v1.0.0`
+4. Create GitHub release with changelogq
+
+### Useful Git Tag Commands
+- List all tags: `git tag`
+- List tags matching pattern: `git tag -l "v*"`
+- Show tag details: `git show v1.0.0`
+- Delete local tag: `git tag -d v1.0.0`
+- Delete remote tag: `git push origin --delete v1.0.0`
+- Push all tags: `git push origin --tags`
+- Checkout specific tag: `git checkout v1.0.0`
